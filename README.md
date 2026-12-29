@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi, I'm Kusuma S 👋
+
+I'm a second-year BCA student learning Python, SQL and AI.
+
+🌐 [View my portfolio](https://kusuma-s-07.github.io)
 
 <!--
 **Kusuma-S-07/Kusuma-S-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
